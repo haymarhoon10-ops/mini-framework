@@ -1,0 +1,141 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+
+  font: 14px Arial, sans-serif;
+
+  background:
+    radial-gradient(circle at top left, #c7b8ff, transparent 30%),
+    radial-gradient(circle at bottom right, #ffb3c7, transparent 25%),
+    linear-gradient(135deg, #f7f3ff, #fff7f2);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.todoapp {
+  width: 550px;
+
+  background: white;
+
+  border-radius: 24px;
+
+  padding: 30px;
+
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+}
+
+h1 {
+  text-align: center;
+
+  font-size: 70px;
+
+  color: #7c3aed;
+
+  margin: 0 0 20px;
+}
+
+.new-todo {
+  width: 100%;
+
+  padding: 18px;
+
+  border: none;
+
+  border-radius: 16px;
+
+  font-size: 18px;
+
+  box-sizing: border-box;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.todo-list {
+  list-style: none;
+
+  padding: 0;
+
+  margin: 25px 0;
+}
+
+.todo-list li {
+  background: #f5f5f5;
+
+  border-radius: 14px;
+
+  margin-bottom: 12px;
+
+  padding: 18px;
+}
+
+.view {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+label {
+  flex: 1;
+
+  font-size: 17px;
+}
+
+.toggle {
+  width: 18px;
+  height: 18px;
+}
+
+.destroy {
+  border: none;
+
+  background: #ef4444;
+
+  color: white;
+
+  width: 28px;
+  height: 28px;
+
+  border-radius: 50%;
+
+  cursor: pointer;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-top: 20px;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+
+  list-style: none;
+
+  padding: 0;
+  margin: 0;
+}
+
+.filters button,
+.clear-completed {
+  border: none;
+
+  padding: 10px 16px;
+
+  border-radius: 10px;
+
+  background: linear-gradient(135deg, #7c3aed, #db2777);
+
+  color: white;
+
+  cursor: pointer;
+}
+
+.todo-count {
+  color: #666;
+}
+
